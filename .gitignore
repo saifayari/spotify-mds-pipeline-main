@@ -1,0 +1,15 @@
+__pycache__/
+logs/
+plugins/
+analyses/
+macros/
+seeds/
+snapshots/
+target/
+tests/
+dbt_project.yml
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
